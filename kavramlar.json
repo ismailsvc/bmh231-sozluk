@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnsanların okuyabileceği alan adlarını sunucuların birbirini tanımasını sağlayan sayısal IP adreslerine çeviren rehber sistemidir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımızda arka planda önce DNS sunucusuna bu adresin IP karşılığı sorulur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodları",
+    "ingilizce": "HTTP Status Codes",
+    "hafta": 3,
+    "tanim": "İstemcinin gönderdiği isteğe karşılık sunucunun işlemin sonucunu bildirmek için döndürdüğü üç haneli sayısal yanıtlardır.",
+    "ornek": "Sayfa sorunsuz yüklendiğinde 200 OK, aranan sayfa sunucuda bulunamadığında ise 404 Not Found kodu döner."
+  },
+  {
+    "id": 3,
+    "terim": "Git",
+    "ingilizce": "Git Version Control",
+    "hafta": 4,
+    "tanim": "Yazılım projelerinde kod üzerinde yapılan değişiklikleri adım adım kaydeden ve geçmiş sürümlere dönmeyi sağlayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "Projede yeni bir özellik denerken kod bozulursa Git sayesinde çalışan son kayda geri dönebiliriz."
+  },
+  {
+    "id": 4,
+    "terim": "Repository (Depo)",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin tüm dosyalarının ve bu dosyalarda yapılan değişiklik geçmişinin saklandığı ana proje klasörüdür.",
+    "ornek": "Ödev dosyalarımızı GitHub üzerinde oluşturduğumuz bmh231-sozluk deposunda barındırıyoruz."
+  },
+  {
+    "id": 5,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfadaki içeriğin sadece görünümünü değil, anlamını ve görevini de tarayıcıya ve arama motorlarına bildiren etiketlerin kullanılmasıdır.",
+    "ornek": "Her yeri div ile sarmak yerine üst menü için nav, ana içerik için main etiketi kullanmak semantik yapıya örnektir."
+  },
+  {
+    "id": 6,
+    "terim": "CSS Box Model",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "Web sayfasındaki her HTML elemanının etrafını saran içerik, iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşan kutu yapısıdır.",
+    "ornek": "Bir butonun yazısı ile kenarlığı arasındaki mesafeyi açmak için padding özelliğini kullanırız."
+  },
+  {
+    "id": 7,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini JavaScript ile erişip değiştirebileceği ağaç yapısında bir nesne modeline dönüştürmesidir.",
+    "ornek": "Bir butona tıklandığında sayfadaki bir başlığın rengini JavaScript ile değiştirmek DOM manipülasyonudur."
+  },
+  {
+    "id": 8,
+    "terim": "Event Listener",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, tuşa basma veya kaydırma gibi etkileşimleri dinleyip ilgili fonksiyonu tetikleyen yapıdır.",
+    "ornek": "Arama kutusuna harf girildiğinde sonuçları filtrelemek için input olay dinleyicisi eklenir."
+  },
+  {
+    "id": 9,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "İnsanların kolayca okuyabileceği ve sistemler arasında veri alışverişi yapmak için kullanılan hafif, metin tabanlı veri formatıdır.",
+    "ornek": "Sözlük terimlerini sunucudan veya dosyadan düzenli bir liste halinde çekmek için JSON formatını kullanıyoruz."
+  },
+  {
+    "id": 10,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcı üzerinden sunuculara asenkron HTTP istekleri gönderip yanıt almayı sağlayan modern JavaScript arayüzüdür.",
+    "ornek": "Sayfa yenilenmeden kavramlar.json dosyasındaki verileri ekrana basmak için fetch fonksiyonu kullanılır."
+  },
+  {
+    "id": 11,
+    "terim": "Component (Bileşen)",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzünü bağımsız, tekrar kullanılabilir ve kendi mantığına sahip küçük parçalara ayıran yapı taşlarıdır.",
+    "ornek": "Bir sitedeki arama çubuğunu veya ürün kartını bir kez tasarlayıp farklı sayfalarda tekrar kullanmak bileşen mantığıdır."
+  },
+  {
+    "id": 12,
+    "terim": "Virtual DOM",
+    "ingilizce": "Virtual DOM",
+    "hafta": 9,
+    "tanim": "Gerçek DOM'un bellekte tutulan hafif bir kopyasıdır; değişiklikleri önce burada hesaplayıp sadece değişen kısımları gerçek ekrana yansıtarak performansı artırır.",
+    "ornek": "Listede tek bir öğe güncellendiğinde tüm sayfanın baştan çizilmesi yerine sadece o öğenin güncellenmesini sağlar."
+  },
+  {
+    "id": 13,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "İstemci ile sunucu arasındaki veri iletişimini SSL/TLS sertifikaları kullanarak şifreleyen ve güvenli hale getiren iletişim protokolüdür.",
+    "ornek": "Tarayıcı adres çubuğunda kilit simgesi gördüğümüzde siteye gönderdiğimiz bilgilerin şifrelenerek korunduğunu anlarız."
+  },
+  {
+    "id": 14,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Git üzerinde proje dosyalarında yapılan değişikliklerin açıklayıcı bir mesajla yerel depoya kalıcı olarak kaydedilmesi işlemidir.",
+    "ornek": "kavramlar.json dosyasını oluşturduktan sonra yaptığımız işi kaydetmek için git commit komutuyla anlık görüntü alırız."
+  },
+  {
+    "id": 15,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "HTML elemanlarını tek boyutlu (yatay veya dikey) eksende esnek bir şekilde hizalamayı, dağıtmayı ve boşluklandırmayı kolaylaştıran CSS yerleşim modelidir.",
+    "ornek": "Sözlük kartlarını ekranda yan yana dizmek ve ekran küçüldüğünde otomatik alt satıra geçirmek için display: flex kullanılır."
+  },
+  {
+    "id": 16,
+    "terim": "Async / Await",
+    "ingilizce": "Asynchronous / Await",
+    "hafta": 7,
+    "tanim": "JavaScript'te zaman alan asenkron işlemleri (örneğin sunucudan veri çekmeyi) senkron kod yazıyormuş gibi okunaklı ve sıralı şekilde yönetmeyi sağlayan sözdizimidir.",
+    "ornek": "Veri sunucudan tamamen gelene kadar bir sonraki satıra geçmemesi için fetch işleminin başına await anahtar kelimesi eklenir."
+  }
+]
